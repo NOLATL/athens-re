@@ -1,8 +1,10 @@
-# Athens RE Intelligence Platform
+# Real Estate Invest Intel (Athens RE Intelligence Platform)
 
 A full-stack investment research tool built for the Athens, GA real estate market — Clarke and Oconee counties. Every active MLS listing is scored nightly across five weighted dimensions (cash flow, appreciation potential, entry price vs. comps, demand signals, and risk), enriched with rent estimates from multiple sources, and delivered to a map-based dashboard each morning.
 
 This started as an economic study to understand the viability of investing in the Athens market. It turned into a platform that serves up real-time analytics for execution.
+
+The story behind it: **[jaredcarollo.com/projects/athens-re](https://jaredcarollo.com/projects/athens-re)**
 
 ---
 
