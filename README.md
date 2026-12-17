@@ -156,7 +156,7 @@ flask --app backend/api/app.py run --port 5000
 # Frontend
 cd frontend
 npm install
-VITE_API_URL=http://localhost:5000 npm run dev
+VITE_API_URL=<api url> npm run dev   # defaults to the local API on port 5000
 
 # Run nightly batch locally
 python -m backend.jobs.nightly_batch --dry-run
