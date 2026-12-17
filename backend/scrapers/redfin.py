@@ -54,7 +54,8 @@ _HEADERS = {
 # 5=Mobile, 6=Co-op, 7=Other, 8=Land
 INVESTMENT_PROP_TYPES = "1,2,3,4"
 
-# Athens per-bed/unit rent estimates (2026-04) — replaced by Phase 5 rent estimator
+# Athens per-bed/unit rent estimates (2026-04): a rough first-pass "rent" on each raw listing.
+# The nightly batch's rent estimator (jobs/nightly_batch.py) writes the real figure to "rent_estimate".
 _RENT_BY_BEDS = {1: 1200, 2: 1500, 3: 1800, 4: 2200, 5: 2600}
 _RENT_BY_UNIT_BEDS = {1: 800, 2: 1050, 3: 1300, 4: 1500}
 
@@ -153,7 +154,7 @@ def _confidence(row: dict) -> str:
 
 
 def _rent_estimate(row: dict) -> str:
-    """Rough rent estimate; replaced by Phase 5 rent estimator."""
+    """Rough first-pass rent for the raw listing; the nightly batch writes the real "rent_estimate"."""
     prop_type = row.get("PROPERTY TYPE", "").lower()
     try:
         beds = max(1, int((row.get("BEDS", "1") or "1").strip()))
